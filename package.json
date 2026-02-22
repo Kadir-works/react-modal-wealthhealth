@@ -1,0 +1,17 @@
+{
+  "name": "react-modal-wealthhealth",
+  "version": "1.0.0",
+  "description": "Reusable React modal component with portal support",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["react", "modal", "portal"],
+  "author": "",
+  "license": "ISC",
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  }
+}
